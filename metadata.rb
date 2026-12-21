@@ -10,8 +10,8 @@ source_url        'https://github.com/sous-chefs/gems'
 issues_url        'https://github.com/sous-chefs/gems/issues'
 chef_version      '>= 15.3'
 
-depends           'apache2'
-depends           'rsync'
+depends 'apache2'
+depends 'rsync'
 
 supports 'debian', '>= 12.0'
 supports 'ubuntu', '>= 22.04'
